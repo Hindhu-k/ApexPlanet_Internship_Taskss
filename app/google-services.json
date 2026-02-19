@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "350927448430",
+    "project_id": "apextask4",
+    "storage_bucket": "apextask4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:350927448430:android:f49ab24ce449be0e67b97f",
+        "android_client_info": {
+          "package_name": "com.example.internshiptask1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB95zKmJ2p74T0f-YXLjPb4POd5CElMzU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
